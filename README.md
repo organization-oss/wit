@@ -1,4 +1,4 @@
-# contract-wit
+# wit
 
 Wasm Component Model interfaces, defined with the WebAssembly Interface Types
 (`.wit`) language.
@@ -28,16 +28,16 @@ world component-math {
 
 | Contract | Format |
 | --- | --- |
-| `contract-json` | JSON Schema |
-| `contract-proto` | Protobuf |
-| `contract-graphql` | GraphQL SDL |
-| `contract-openapi` | OpenAPI 3.1 |
-| `contract-sql` | SQL DDL |
-| **`contract-wit`** | WebAssembly Interface Types |
+| `json` | JSON Schema |
+| `proto` | Protobuf |
+| `graphql` | GraphQL SDL |
+| `json/openapi` | OpenAPI 3.1 |
+| `sql` | SQL DDL |
+| **`wit`** | WebAssembly Interface Types |
 
 This repository defines interfaces only. Implementations live in the language
-packages (`package-rs`, `package-zig`, `package-cpp`) and raw assembly lives in
-`package-wat`.
+packages (`rust`, `zig`, `cplusplus`) and raw assembly lives in
+`webassembly-text`.
 
 ## Validation
 
